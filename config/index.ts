@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
 export const siteConfig: Metadata = {
-  title: "John Doe | Space Portfolio",
-  description: "Welcome to my full stack Next.js 14 space portfolio.",
+  title: "Juan Carlos Aguila | Interactive Portfolio",
+  description: "Senior Full Stack Engineer with 10+ years of experience building scalable SaaS platforms, AI-powered applications, cloud solutions and enterprise software using Laravel, FastAPI, React, Next.js and modern technologies.",
   keywords: [
     "reactjs",
     "nextjs",
@@ -35,7 +35,7 @@ export const siteConfig: Metadata = {
     "css",
   ] as Array<string>,
   authors: {
-    name: "Sanidhya Kumar Verma",
-    url: "https://github.com/sanidhyy",
+    name: "Juan Carlos Aguila",
+    url: "https://github.com/JuanCarlosAguilaOrg",
   },
 } as const;

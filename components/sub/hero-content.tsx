@@ -10,66 +10,218 @@ import {
   slideInFromTop,
 } from "@/lib/motion";
 
+const stats = [
+  {
+    value: "10+",
+    label: "Years Experience",
+  },
+  {
+    value: "40+",
+    label: "Projects",
+  },
+  {
+    value: "20+",
+    label: "API Integrations",
+  },
+  {
+    value: "6+",
+    label: "SaaS Platforms",
+  },
+];
+
+const technologies = [
+  "Laravel",
+  "FastAPI",
+  "React",
+  "Next.js",
+  "TypeScript",
+  "OpenAI",
+  "Docker",
+];
+
 export const HeroContent = () => {
   return (
-    <motion.div
+    <motion.section
       initial="hidden"
       animate="visible"
-      className="flex flex-row items-center justify-center px-20 mt-40 w-full z-[20]"
+      className="relative flex flex-col lg:flex-row items-center justify-between px-8 lg:px-20 mt-36 w-full z-20"
     >
-      <div className="h-full w-full flex flex-col gap-5 justify-center m-auto text-start">
+      {/* LEFT CONTENT */}
+      {/* LEFT CONTENT */}
+<div
+  className="
+    relative
+    z-20
+    flex
+    flex-col
+    justify-center
+    gap-6
+    max-w-3xl
+
+    p-6
+    md:p-0
+
+    rounded-3xl
+
+    bg-black/45
+    md:bg-transparent
+
+    backdrop-blur-md
+    md:backdrop-blur-0
+
+    border
+    border-white/10
+    md:border-0
+  "
+>
+        {/* Badge */}
         <motion.div
           variants={slideInFromTop}
-          className="Welcome-box py-[8px] px-[7px] border border-[#7042f88b] opacity-[0.9]]"
+          className="Welcome-box w-fit py-2 px-3 border border-[#7042f88b]"
         >
-          <SparklesIcon className="text-[#b49bff] mr-[10px] h-5 w-5" />
-          <h1 className="Welcome-text text-[13px]">
-            Fullstack Developer Portfolio
+                      <div
+              className="
+                absolute
+                inset-0
+
+                bg-gradient-to-b
+                from-black/70
+                via-black/50
+                to-transparent
+
+                md:hidden
+
+                z-0
+              "
+          />
+          <SparklesIcon className="text-[#b49bff] mr-2 h-5 w-5" />
+          <h1 className="Welcome-text text-sm">
+            Senior Full Stack Engineer • AI • SaaS • Cloud
           </h1>
         </motion.div>
 
-        <motion.div
-          variants={slideInFromLeft(0.5)}
-          className="flex flex-col gap-6 mt-6 text-6xl text-bold text-white max-w-[600px] w-auto h-auto"
+        {/* Title */}
+        <motion.h1
+          variants={slideInFromLeft(0.3)}
+          className="text-5xl md:text-7xl font-bold leading-tight text-white"
         >
-          <span>
-            Providing{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500">
-              the best
-            </span>{" "}
-            project experience.
+          Building{" "}
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500">
+            Scalable Digital Systems
           </span>
-        </motion.div>
+        </motion.h1>
 
+        {/* Description */}
         <motion.p
-          variants={slideInFromLeft(0.8)}
-          className="text-lg text-gray-400 my-5 max-w-[600px]"
+          variants={slideInFromLeft(0.5)}
+          className="text-lg text-gray-300 leading-8 max-w-2xl"
         >
-          I&apos;m a Full Stack Software Engineer with experience in Website,
-          Mobile, and Software development. Check out my projects and skills.
+          Senior Full Stack Engineer with more than 10 years of experience
+          designing SaaS platforms, enterprise applications, cloud solutions,
+          REST APIs and AI-powered software. Passionate about building reliable,
+          scalable and high-performance systems using modern technologies.
         </motion.p>
 
-        <motion.a
-          variants={slideInFromLeft(1)}
-          className="py-2 button-primary text-center text-white cursor-pointer rounded-lg max-w-[200px]"
+        {/* Stats */}
+        <motion.div
+          variants={slideInFromLeft(0.7)}
+          className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-2"
         >
-          Learn more
-        </motion.a>
+          {stats.map((item) => (
+            <div
+              key={item.label}
+              className="rounded-xl border border-white/10 bg-white/5 backdrop-blur-sm p-4"
+            >
+              <h3 className="text-3xl font-bold text-cyan-400">
+                {item.value}
+              </h3>
+              <p className="text-gray-400 text-sm mt-1">
+                {item.label}
+              </p>
+            </div>
+          ))}
+        </motion.div>
+
+        {/* Buttons */}
+        <motion.div
+          variants={slideInFromLeft(0.9)}
+          className="flex flex-wrap gap-4 mt-4"
+        >
+          <a
+            href="#projects"
+            className="button-primary px-8 py-3 rounded-lg text-white text-center"
+          >
+            Explore Missions
+          </a>
+
+          <a
+            href="/JuanCarlosAguilaCV.pdf"
+            target="_blank"
+            className="
+              border
+              border-purple-500
+              px-8
+              py-3
+              rounded-lg
+              text-white
+              hover:bg-purple-600/20
+              transition-all
+            "
+  >
+            Download Resume
+          </a>
+          <a
+              href="https://wa.me/522212082035?text=Hello%20Juan%20Carlos,%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20talk%20about%20a%20project."
+              target="_blank"
+              rel="noopener noreferrer"
+              className="
+                bg-green-600
+                hover:bg-green-700
+                px-8
+                py-3
+                rounded-lg
+                text-white
+                font-medium
+                transition-all
+                hover:scale-105
+                shadow-lg
+                shadow-green-500/20
+              "
+            >Whatsapp</a>
+        </motion.div>
+
+        {/* Technologies */}
+        <motion.div
+          variants={slideInFromLeft(1.1)}
+          className="flex flex-wrap gap-3 mt-6"
+        >
+          {technologies.map((tech) => (
+            <span
+              key={tech}
+              className="px-4 py-2 rounded-full bg-white/5 border border-white/10 text-sm text-gray-300 hover:border-cyan-400 transition-all"
+            >
+              {tech}
+            </span>
+          ))}
+        </motion.div>
+
       </div>
 
+      {/* RIGHT IMAGE */}
       <motion.div
         variants={slideInFromRight(0.8)}
-        className="w-full h-full flex justify-center items-center"
+        className="flex justify-center items-center mt-12 lg:mt-0"
       >
         <Image
           src="/hero-bg.svg"
-          alt="work icons"
-          height={650}
+          alt="Space Background"
           width={650}
+          height={650}
           draggable={false}
-          className="select-none"
+          className="select-none pointer-events-none"
+          priority
         />
       </motion.div>
-    </motion.div>
+    </motion.section>
   );
 };

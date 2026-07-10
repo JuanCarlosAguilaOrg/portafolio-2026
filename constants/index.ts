@@ -38,19 +38,7 @@ export const SKILL_DATA = [
     width: 80,
     height: 80,
   },
-  {
-    skill_name: "Redux",
-    image: "redux.png",
-    width: 80,
-    height: 80,
-  },
-  {
-    skill_name: "React Query",
-    image: "reactquery.png",
-    width: 80,
-    height: 80,
-  },
-  {
+     {
     skill_name: "TypeScript",
     image: "ts.png",
     width: 80,
@@ -90,20 +78,16 @@ export const SKILL_DATA = [
 
 export const SOCIALS = [
   {
-    name: "Instagram",
-    icon: RxInstagramLogo,
-    link: "https://instagram.com",
+        name: "GitHub",
+        icon: RxGithubLogo,
+        link: "https://github.com/JuanCarlosAguilaOrg",
   },
   {
-    name: "Facebook",
-    icon: FaFacebook,
-    link: "https://facebook.com",
-  },
-  {
-    name: "Twitter",
-    icon: RxTwitterLogo,
-    link: "https://x.com/_sanidhyy",
-  },
+      name: "Linkedin",
+      icon: RxLinkedinLogo,
+      link: "https://www.linkedin.com/in/juan-carlos-aguila-pedraza-5358b0b5/",
+    },
+    
 ] as const;
 
 export const FRONTEND_SKILL = [
@@ -126,6 +110,12 @@ export const FRONTEND_SKILL = [
     height: 65,
   },
   {
+    skill_name: "Bootstrap",
+    image: "Bootstrap.png",
+    width: 65,
+    height: 65,
+  },
+  {
     skill_name: "Tailwind CSS",
     image: "tailwind.png",
     width: 80,
@@ -142,22 +132,17 @@ export const FRONTEND_SKILL = [
     image: "react.png",
     width: 80,
     height: 80,
-  },
-  {
-    skill_name: "Redux",
-    image: "redux.png",
-    width: 80,
-    height: 80,
-  },
-  {
-    skill_name: "React Query",
-    image: "reactquery.png",
-    width: 80,
-    height: 80,
-  },
+  },  
+ 
   {
     skill_name: "TypeScript",
     image: "ts.png",
+    width: 80,
+    height: 80,
+  },
+  {
+    skill_name: "Vue js",
+    image: "Vue.js.png",
     width: 80,
     height: 80,
   },
@@ -170,6 +155,19 @@ export const FRONTEND_SKILL = [
 ] as const;
 
 export const BACKEND_SKILL = [
+  
+  {
+    skill_name: "PHP",
+    image: "PHP.png",
+    width: 80,
+    height: 80,
+  },
+  {
+    skill_name: "Python",
+    image: "Python.png",
+    width: 80,
+    height: 80,
+  },
   {
     skill_name: "Node.js",
     image: "node.png",
@@ -205,19 +203,9 @@ export const BACKEND_SKILL = [
     image: "mysql.png",
     width: 70,
     height: 70,
-  },
-  {
-    skill_name: "Prisma",
-    image: "prisma.png",
-    width: 70,
-    height: 70,
-  },
-  {
-    skill_name: "Graphql",
-    image: "graphql.png",
-    width: 80,
-    height: 80,
-  },
+  }
+ 
+  
 ] as const;
 
 export const FULLSTACK_SKILL = [
@@ -228,11 +216,12 @@ export const FULLSTACK_SKILL = [
     height: 70,
   },
   {
-    skill_name: "Tauri",
-    image: "tauri.png",
+    skill_name: "Fastapi",
+    image: "FastAPI.png",
     width: 70,
     height: 70,
   },
+  
   {
     skill_name: "Docker",
     image: "docker.png",
@@ -250,13 +239,13 @@ export const FULLSTACK_SKILL = [
 
 export const OTHER_SKILL = [
   {
-    skill_name: "Go",
-    image: "go.png",
+    skill_name: "Laravel",
+    image: "laravel-2.svg",
     width: 60,
     height: 60,
   },
 ] as const;
-
+/*
 export const PROJECTS = [
   {
     title: "Modern Next.js 14 Portfolio",
@@ -280,7 +269,75 @@ export const PROJECTS = [
     link: "https://example.com",
   },
 ] as const;
+*/
+export const PROJECTS = [
+{
+    title:"Vuelo Interior SaaS",
 
+    description:
+    "Platform for psychologists to manage patients, appointments and clinical workflows.",
+
+    image:"/projects/project-vuelo-interior.png",
+
+    link:"https://vuelointerior.onrender.com/login",
+
+
+    mission:"MISSION 01",
+
+    category:"AI Powered SaaS",
+
+    impact:[
+        "SaaS architecture",
+        "Patient management",
+        "Appointment automation"
+    ],
+
+    technologies:[
+        "FastAPI",
+        "React",
+        "PostgreSQL",
+        "OpenAI"
+    ],
+
+
+    status:"ACTIVE DEVELOPMENT"
+},
+
+
+{
+    title:"Electronic Invoicing Platform",
+
+    description:
+    "Enterprise platform focused on electronic invoicing and business automation.",
+
+    image:"/projects/project-dfacture.png",
+
+    link:"https://micuenta.idea15.com/login-app",
+
+
+    mission:"MISSION 02",
+
+    category:"Enterprise SaaS",
+
+
+    impact:[
+        "Legacy modernization",
+        "API integrations",
+        "Cloud deployment"
+    ],
+
+
+    technologies:[
+        "Laravel",
+        "React",
+        "Docker"
+    ],
+
+
+    status:"COMPLETED"
+}
+
+];
 export const FOOTER_DATA = [
   {
     title: "Community",
