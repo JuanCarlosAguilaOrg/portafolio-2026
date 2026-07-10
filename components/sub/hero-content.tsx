@@ -101,27 +101,26 @@ export const HeroContent = () => {
         </motion.div>
 
         {/* Title */}
-        <motion.h1
+       <motion.h1
           variants={slideInFromLeft(0.3)}
           className="text-5xl md:text-7xl font-bold leading-tight text-white"
         >
-          Building{" "}
+          Ingeniería de Software para{" "}
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500">
-            Scalable Digital Systems
+            Productos Digitales
           </span>
         </motion.h1>
 
-        {/* Description */}
         <motion.p
           variants={slideInFromLeft(0.5)}
           className="text-lg text-gray-300 leading-8 max-w-2xl"
         >
-          Senior Full Stack Engineer with more than 10 years of experience
-          designing SaaS platforms, enterprise applications, cloud solutions,
-          REST APIs and AI-powered software. Passionate about building reliable,
-          scalable and high-performance systems using modern technologies.
+          Diseño y desarrollo plataformas SaaS, aplicaciones empresariales y soluciones
+          impulsadas por Inteligencia Artificial. A lo largo de más de una década he
+          participado en todo el ciclo de vida del software, desde la arquitectura y el
+          desarrollo hasta el despliegue y la evolución de productos que resuelven
+          problemas reales de negocio.
         </motion.p>
-
         {/* Stats */}
         <motion.div
           variants={slideInFromLeft(0.7)}

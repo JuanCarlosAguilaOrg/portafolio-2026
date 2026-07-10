@@ -4,6 +4,8 @@ import { TechnologyBadge } from "./technology-badge";
 interface Props {
 
  mission:string;
+company: string;
+
  title:string;
  period:string;
  project:string;
@@ -16,6 +18,7 @@ interface Props {
 
 export const MissionCard = ({
  mission,
+ company,
  title,
  period,
  project,
@@ -74,7 +77,18 @@ text-gray-400
 
 </div>
 
-
+<p
+  className="
+  mt-6
+  text-sm
+  uppercase
+  tracking-[0.35em]
+  text-cyan-400
+  font-semibold
+  "
+>
+  {company}
+</p>
 
 <h3
 className="

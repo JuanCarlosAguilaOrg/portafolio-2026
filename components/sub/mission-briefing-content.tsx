@@ -199,16 +199,11 @@ export const MissionBriefingContent = () => {
           leading-8
           "
         >
+          Soy <span className="text-white font-semibold">Senior Full Stack Engineer</span> con más de 10 años de experiencia diseñando y desarrollando plataformas SaaS, aplicaciones web empresariales y soluciones escalables utilizando Laravel, React, Next.js, Python (FastAPI), PostgreSQL y Docker. He participado en todo el ciclo de vida del software, desde el análisis y diseño de la arquitectura hasta el despliegue y la evolución de productos en producción.
 
-          I'm a Senior Full Stack Engineer with over 10 years of experience
-          building scalable web applications, SaaS platforms, enterprise
-          software and AI-powered solutions.
+          <br /><br />
 
-          <br/><br/>
-
-          Throughout my career, I have designed backend architectures,
-          modernized legacy systems, developed API ecosystems and delivered
-          reliable software solutions that solve real business problems.
+          A lo largo de mi trayectoria he desarrollado plataformas para salud, facturación electrónica, comercio y automatización empresarial; modernizando sistemas legacy, integrando APIs y servicios de terceros, implementando soluciones con Inteligencia Artificial y construyendo software que optimiza procesos y genera valor para empresas y usuarios.
 
         </motion.p>
 

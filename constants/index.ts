@@ -271,72 +271,313 @@ export const PROJECTS = [
 ] as const;
 */
 export const PROJECTS = [
-{
-    title:"Vuelo Interior SaaS",
+  {
+    title: "Vuelo Interior",
 
     description:
-    "Platform for psychologists to manage patients, appointments and clinical workflows.",
+      "Plataforma SaaS para la administración de consultorios psicológicos. Diseñé la arquitectura Full Stack, desarrollé APIs REST, panel administrativo, autenticación, historial clínico y despliegue en la nube.",
 
-    image:"/projects/project-vuelo-interior.png",
+    image: "/projects/project-vuelo-interior.png",
 
-    link:"https://vuelointerior.onrender.com/login",
+    link: "https://vuelointerior.onrender.com/login",
 
+    mission: "MISIÓN 01",
 
-    mission:"MISSION 01",
+    category: "SaaS para Salud",
 
-    category:"AI Powered SaaS",
-
-    impact:[
-        "SaaS architecture",
-        "Patient management",
-        "Appointment automation"
+    impact: [
+      "Arquitectura SaaS escalable",
+      "Gestión integral de pacientes",
+      "Automatización de citas y expedientes clínicos"
     ],
 
-    technologies:[
-        "FastAPI",
-        "React",
-        "PostgreSQL",
-        "OpenAI"
+    technologies: [
+      "FastAPI",
+      "React",
+      "PostgreSQL",
+      "Tailwind CSS",
+      "OpenAI"
     ],
 
+    status: "EN DESARROLLO"
+  },
 
-    status:"ACTIVE DEVELOPMENT"
-},
 
-
-{
-    title:"Electronic Invoicing Platform",
+  {
+    title: "DFacture",
 
     description:
-    "Enterprise platform focused on electronic invoicing and business automation.",
+      "Plataforma empresarial de facturación electrónica. Participé en el desarrollo de nuevos módulos, integración de APIs REST, migración de funcionalidades legacy y optimización de procesos de negocio.",
 
-    image:"/projects/project-dfacture.png",
+    image: "/projects/project-dfacture.png",
 
-    link:"https://micuenta.idea15.com/login-app",
+    link: "https://micuenta.idea15.com/login-app",
 
+    mission: "MISIÓN 02",
 
-    mission:"MISSION 02",
+    category: "SaaS Empresarial",
 
-    category:"Enterprise SaaS",
-
-
-    impact:[
-        "Legacy modernization",
-        "API integrations",
-        "Cloud deployment"
+    impact: [
+      "Modernización de aplicaciones legacy",
+      "Integración con APIs empresariales",
+      "Automatización de procesos fiscales"
     ],
 
-
-    technologies:[
-        "Laravel",
-        "React",
-        "Docker"
+    technologies: [
+      "AdonisJS",
+      "Vue.js",
+      "Quasar",
+      "PostgreSQL"
     ],
 
+    status: "EN PRODUCCIÓN"
+  },
 
-    status:"COMPLETED"
+
+  {
+    title: "A Comer Club – Toks",
+
+    description:
+      "Plataforma nacional de promociones para la cadena de restaurantes Toks. Implementé nuevas funcionalidades, optimicé procesos existentes e integré servicios para mejorar la experiencia de los usuarios.",
+
+    image: "/projects/acomerclub.png",
+
+    link: "https://accqamkt.axity.com/home",
+
+    mission: "MISIÓN 03",
+
+    category: "Plataforma de Promociones",
+
+    impact: [
+      "Desarrollo de nuevas funcionalidades",
+      "Integración de servicios",
+      "Optimización del rendimiento"
+    ],
+
+    technologies: [
+      "Laravel",
+      "Vue.js",
+      "JavaScript",
+      "MySQL"
+    ],
+
+    status: "PROYECTO FINALIZADO"
+  },
+
+
+  {
+    title: "Recomendador de Platillos – Toks",
+
+    description:
+      "Motor inteligente basado en reglas de negocio para recomendar platillos personalizados a los clientes de Toks, mejorando la experiencia de compra y el proceso de recomendación.",
+
+    image: "/projects/recomendaciontoks.png",
+
+    link: "https://www.toks.com.mx/",
+
+    mission: "MISIÓN 04",
+
+    category: "Motor de Recomendación",
+
+    impact: [
+      "Personalización de la experiencia del cliente",
+      "Motor basado en reglas de negocio",
+      "Optimización del proceso de recomendación"
+    ],
+
+    technologies: [
+      "Laravel",
+      "JavaScript",
+      "MySQL"
+    ],
+
+    status: "PROYECTO FINALIZADO"
+  },
+
+
+  {
+    title: "Regalando Flores",
+
+    description:
+      "Tienda en línea especializada en venta de arreglos florales. Implementé la plataforma ecommerce, configuración de productos, experiencia de compra y administración del contenido comercial.",
+
+    image: "/projects/regalandoflores.png",
+
+    link: "https://regalandoflores.com/",
+
+    mission: "MISIÓN 05",
+
+    category: "E-commerce",
+
+    impact: [
+      "Digitalización del proceso de venta",
+      "Catálogo de productos online",
+      "Plataforma comercial autogestionable"
+    ],
+
+    technologies: [
+      "WordPress",
+      "WooCommerce",
+      "PHP",
+      "MySQL"
+    ],
+
+    status: "PROYECTO FINALIZADO"
+  },
+
+
+  {
+    title: "Corazón de Jaguar",
+
+    description:
+      "Sitio web para restaurante orientado a mejorar su presencia digital, mostrar su propuesta gastronómica y facilitar la comunicación con clientes.",
+
+    image: "/projects/corazonjaguar.png",
+
+    link: "https://corazondejaguar.mx/",
+
+    mission: "MISIÓN 06",
+
+    category: "Sitio Web Empresarial",
+
+    impact: [
+      "Presencia digital para negocio gastronómico",
+      "Información comercial centralizada",
+      "Experiencia web optimizada para clientes"
+    ],
+
+    technologies: [
+      "PHP",
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "MySQL"
+    ],
+
+    status: "PROYECTO FINALIZADO"
+  },
+
+
+  {
+    title: "Hotel Rosa Mate",
+
+    description:
+      "Sitio web para hotel enfocado en presentar habitaciones, servicios y experiencia del hospedaje mediante una plataforma digital personalizada.",
+
+    image: "/projects/rosamate.png",
+
+    link: "https://www.casarosamate.com/",
+
+    mission: "MISIÓN 07",
+
+    category: "Turismo y Hospedaje",
+
+    impact: [
+      "Digitalización de servicios hoteleros",
+      "Mejora de presencia online",
+      "Información turística accesible"
+    ],
+
+    technologies: [
+      "PHP",
+      "HTML5",
+      "CSS3",
+      "JavaScript"
+    ],
+
+    status: "PROYECTO FINALIZADO"
+  },
+
+
+  {
+    title: "Hotel Casa Santo Origen",
+
+    description:
+      "Sitio web institucional para hotel boutique. Desarrollé una plataforma digital para mostrar instalaciones, servicios y generar una experiencia visual para visitantes.",
+
+    image: "/projects/santoorigen.png",
+
+    link: "https://www.hotelcasasantoorigen.com/",
+
+    mission: "MISIÓN 08",
+
+    category: "Turismo y Hospedaje",
+
+    impact: [
+      "Presencia digital para hotel boutique",
+      "Diseño orientado a conversión",
+      "Información de servicios y reservas"
+    ],
+
+    technologies: [
+      "PHP",
+      "HTML5",
+      "CSS3",
+      "JavaScript"
+    ],
+
+    status: "PROYECTO FINALIZADO"
+  },
+
+
+  {
+    title: "Interclean",
+
+    description:
+      "Sitio web empresarial para compañía especializada en servicios de limpieza profesional. Implementé una plataforma informativa para comunicar servicios, soluciones empresariales y contacto comercial.",
+
+    image: "/projects/interclean.png",
+
+    link: "https://interclean.mx/",
+
+    mission: "MISIÓN 09",
+
+    category: "Sitio Web Corporativo",
+
+    impact: [
+      "Digitalización de servicios empresariales",
+      "Generación de presencia comercial online",
+      "Mejora del canal de contacto con clientes"
+    ],
+
+    technologies: [
+      "PHP",
+      "HTML5",
+      "CSS3",
+      "JavaScript"
+    ],
+
+    status: "PROYECTO FINALIZADO"
+  },
+  {
+  title: "Hotel La Joya",
+
+  description:
+    "Sitio web para cadena hotelera orientado a la promoción de habitaciones, servicios, eventos y reservaciones. Desarrollé una plataforma digital personalizada para fortalecer la presencia online del hotel y mejorar la experiencia de los visitantes.",
+
+  image: "/projects/hotellajoya.png",
+
+  link: "https://lajoyahoteles.com/",
+
+  mission: "MISIÓN 10",
+
+  category: "Turismo y Hospedaje",
+
+  impact: [
+    "Digitalización de la experiencia del huésped",
+    "Presentación de habitaciones y servicios hoteleros",
+    "Canal digital para reservaciones y contacto comercial"
+  ],
+
+  technologies: [
+    "PHP",
+    "HTML5",
+    "CSS3",
+    "JavaScript"
+  ],
+
+  status: "PROYECTO FINALIZADO"
 }
-
 ];
 export const FOOTER_DATA = [
   {
