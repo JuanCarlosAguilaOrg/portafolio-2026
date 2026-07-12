@@ -21,7 +21,6 @@ Designed with a space-inspired experience to showcase enterprise software, SaaS 
 ## 📸 Preview
 
 <p align="center">
-(Aquí después colocaremos un GIF o screenshot)
 
 </p>
 
